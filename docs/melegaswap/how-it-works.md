@@ -44,7 +44,7 @@ The swap screen also shows a **protocol fee** preview, calculated as 25% of the 
 
 Liquidity providers deposit two tokens in the pool ratio and receive LP tokens. They earn a share of the trading fees for as long as they stay in the pool. Removing liquidity returns both tokens. You can choose to receive the native asset in wrapped form (**Receive as Wrapped Native**).
 
-**AI Liquidity Builder (beta)** is a separate, automated liquidity program for project tokens. It is in beta and carries extra risk: read [AI Liquidity Builder](ai-liquidity-builder.md) before using it.
+**AI Liquidity Builder:** release in progress. See [AI Liquidity Builder](ai-liquidity-builder.md).
 
 ## Farms
 

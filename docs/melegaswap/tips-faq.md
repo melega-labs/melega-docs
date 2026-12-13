@@ -46,9 +46,9 @@ The contracts listed on marco.melega.ai, CoinMarketCap and CoinGecko. Earlier de
 </details>
 
 <details>
-<summary>Is the AI Liquidity Builder safe to use?</summary>
+<summary>What is the status of the AI Liquidity Builder?</summary>
 
-It is a beta feature with additional risk, and no audit covers it. Read [AI Liquidity Builder](ai-liquidity-builder.md) first.
+Release in progress. The earlier version is not being offered while it is redeveloped. See [AI Liquidity Builder](ai-liquidity-builder.md).
 </details>
 
 <details>

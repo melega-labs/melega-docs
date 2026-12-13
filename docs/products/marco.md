@@ -16,7 +16,7 @@ The definitive MARCO contracts are the ones listed on marco.melega.ai, [CoinMark
 | Polygon | [`0xF31A621A0e75d90fdA320EeE52956D718Fa34615`](https://polygonscan.com/token/0xF31A621A0e75d90fdA320EeE52956D718Fa34615) |
 | Robinhood Chain | [`0x803925DacEcCc32343cdac0C731dB07a1A384bFB`](https://robinhoodchain.blockscout.com/token/0x803925DacEcCc32343cdac0C731dB07a1A384bFB) |
 | Arc | [`0x30Eb6f2878f60Ba0eD6418BFE7CAdCd0F475A265`](https://arc-scan.org/token/0x30Eb6f2878f60Ba0eD6418BFE7CAdCd0F475A265) |
-| Base | [`0xa2c8b941542AE0599774D1661CB7B773BC0e79C7`](https://basescan.org/token/0xa2c8b941542AE0599774D1661CB7B773BC0e79C7) (listed on marco.melega.ai; not yet on CoinMarketCap or CoinGecko) |
+| Base | [`0xa2c8b941542AE0599774D1661CB7B773BC0e79C7`](https://basescan.org/token/0xa2c8b941542AE0599774D1661CB7B773BC0e79C7) - **official, pending a correct listing** on CoinMarketCap and CoinGecko (listed on marco.melega.ai) |
 
 {% hint style="danger" %}
 Earlier MARCO deployments were **test deployments** and are **legacy**. Do not use them as MARCO. The registry marks each one: [melega-contracts](https://github.com/melega-labs/melega-contracts).

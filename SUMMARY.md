@@ -7,7 +7,7 @@
 
 * [Overview](docs/melegaswap/overview.md)
 * [How it works](docs/melegaswap/how-it-works.md)
-* [AI Liquidity Builder (beta)](docs/melegaswap/ai-liquidity-builder.md)
+* [AI Liquidity Builder (release in progress)](docs/melegaswap/ai-liquidity-builder.md)
 * [User guide](docs/melegaswap/user-guide.md)
 * [Tips & FAQ](docs/melegaswap/tips-faq.md)
 * [Reference](docs/melegaswap/reference.md)

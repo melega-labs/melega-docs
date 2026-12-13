@@ -81,7 +81,11 @@ The definitive MARCO contracts are the ones listed on **[marco.melega.ai](https:
 | Polygon | [`0xF31A621A0e75d90fdA320EeE52956D718Fa34615`](https://polygonscan.com/token/0xF31A621A0e75d90fdA320EeE52956D718Fa34615) | marco.melega.ai · CoinMarketCap · CoinGecko |
 | Robinhood Chain | [`0x803925DacEcCc32343cdac0C731dB07a1A384bFB`](https://robinhoodchain.blockscout.com/token/0x803925DacEcCc32343cdac0C731dB07a1A384bFB) | marco.melega.ai · CoinMarketCap · CoinGecko |
 | Arc | [`0x30Eb6f2878f60Ba0eD6418BFE7CAdCd0F475A265`](https://arc-scan.org/token/0x30Eb6f2878f60Ba0eD6418BFE7CAdCd0F475A265) | marco.melega.ai · CoinMarketCap · CoinGecko |
-| Base | [`0xa2c8b941542AE0599774D1661CB7B773BC0e79C7`](https://basescan.org/token/0xa2c8b941542AE0599774D1661CB7B773BC0e79C7) | marco.melega.ai (not yet listed on CoinMarketCap or CoinGecko) |
+| Base | [`0xa2c8b941542AE0599774D1661CB7B773BC0e79C7`](https://basescan.org/token/0xa2c8b941542AE0599774D1661CB7B773BC0e79C7) | **Official, pending a correct listing** on CoinMarketCap and CoinGecko (listed on marco.melega.ai) |
+
+{% hint style="info" %}
+**Base:** `0xa2c8…79C7` is the **official** MARCO contract on Base and is **pending a correct listing** on CoinMarketCap and CoinGecko. It is not a legacy contract.
+{% endhint %}
 
 {% hint style="danger" %}
 **Legacy contracts.** Earlier MARCO deployments were **test deployments** and are now **legacy**. Do **not** use them as MARCO: Base `0x56e4…d8d7`, Polygon `0xD3e2…8AC2`, the Solana OFT mint `AtiJdv…nm2V`, and the LayerZero OFT / adapter `0xC92B…399E`. The full list, with statuses, is in [melega-contracts](https://github.com/melega-labs/melega-contracts).
@@ -107,7 +111,6 @@ Only what is confirmed from verified source code, on-chain reads and the open-so
 | Smart-router fee | Defined as 25% of the estimated DEX gas fee. The live site shows it as "preview only · Not collected" | Open-source frontend fee schedule · melega.finance swap page |
 | Create token | 0.10 BNB | Fee schedule in the open-source frontend |
 | Create pool | Free when the staking token is MARCO, otherwise 0.25 BNB | Fee schedule in the open-source frontend |
-| AI Liquidity Builder (beta) | 10% of each automated execution | In-app Liquidity Builder docs and fee schedule. See [AI Liquidity Builder](ai-liquidity-builder.md) |
 | Bridge fees | Shown in the bridge quote before you confirm | melega.finance bridge page |
 | Network gas | Paid in the chain's native asset | |
 
@@ -131,5 +134,5 @@ The fee schedule is the configuration published in the open-source frontend ([me
 | Farms | [melega.finance/farms](https://www.melega.finance/farms) |
 | Pools | [melega.finance/pools](https://www.melega.finance/pools) |
 | MARCO Bridge | [melega.finance/bridge](https://www.melega.finance/bridge) |
-| AI Liquidity Builder (beta) | [AI Liquidity Builder](ai-liquidity-builder.md) |
+| AI Liquidity Builder (release in progress) | [AI Liquidity Builder](ai-liquidity-builder.md) |
 | Audits | [AUDITS.md](https://github.com/melega-labs/melega-contracts/blob/main/AUDITS.md) |

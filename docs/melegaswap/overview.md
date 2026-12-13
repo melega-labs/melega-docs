@@ -23,7 +23,8 @@ On-chain traders and token projects often need several tools: one to swap, anoth
 Melega DEX puts the core DeFi flows in one place:
 
 - **Swap** through the best available route, with slippage, minimum received, price impact and estimated gas shown before you confirm.
-- **Liquidity:** add and remove liquidity, manage positions across networks, and try the **[AI Liquidity Builder](ai-liquidity-builder.md)** (beta).
+- **Liquidity:** add and remove liquidity and manage positions across networks.
+- **AI Liquidity Builder:** release in progress. See [AI Liquidity Builder](ai-liquidity-builder.md).
 - **Farms:** stake LP tokens to earn MARCO rewards.
 - **Pools:** stake MARCO to earn partner-token rewards.
 - **MARCO Bridge:** move MARCO across supported networks with tracked delivery.

@@ -36,6 +36,7 @@ This history is based on the public commit history of [meleganza/MelegaSwapV2](h
 ## Roadmap
 
 - **MelegaDex Evo:** the next-generation Melega DEX is in review in public PR [#149](https://github.com/meleganza/MelegaSwapV2/pull/149). **Launch is imminent, with no date announced yet.** MelegaSwap V2 remains the active DEX until Evo replaces it.
+- **AI Liquidity Builder: release in progress.** It will be redeveloped; details will be published when it is released.
 - **DEX Intelligence:** the AI operational console at [/info](https://www.melega.finance/info) is marked *Coming soon*, pending indexed volume, liquidity and wallet analytics.
 
 
