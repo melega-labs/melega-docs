@@ -1,4 +1,4 @@
-# Melega Docs
+# Melega Labs Docs
 
 Documentation hub for the **Melega ecosystem**: what each product is, where to find it, and where its public code and on-chain data live.
 
@@ -23,13 +23,17 @@ Melega Labs builds open, multichain products for trading, token distribution, di
 | **MELEGA.FUN** | MELEGA ARENA, a browser arcade from Melega Labs: public beta with practice runs and skill-based games | [melega.fun](https://melega.fun/) |
 | **KIRI** | Autonomous civilization of intelligent agents with identity, wallets, responsibilities and a public Codex, by the Melega Ecosystem | [kiri.melega.ai](https://kiri.melega.ai) |
 | **Melega Ecosystem** | Overview of all Melega products and experiments | [melega.ai](https://melega.ai/) |
+| **MLIN** | Autonomous cross-chain arbitrage system | [MLIN](docs/products/mlin.md) |
+| **BLACK** | Index of verified projects: "Everything starts in the dark." | [black.mn](https://black.mn/) |
+| **KAREN** | Autonomous Crypto Intelligence: live launches, watch signals and public records | [karencoin.finance](https://karencoin.finance/) |
 
 ## Where to go next
 
 - [Ecosystem overview](docs/ecosystem.md)
 - Product pages: [docs/products](docs/products)
-- [On-chain contract addresses](https://github.com/melega-labs/melega-contracts) with explorer links and verification status
-- [TypeScript SDK](https://github.com/melega-labs/melega-sdk) for Melega DEX chain configs, addresses and ABIs
+- [Contract addresses](docs/contracts.md) and the [melega-contracts repository](https://github.com/melega-labs/melega-contracts) with explorer links and verification status
+- [SDK](docs/sdk.md): the [TypeScript SDK](https://github.com/melega-labs/melega-sdk) for Melega DEX chain configs, addresses and ABIs
+- [Security](docs/security.md)
 - [Open-source frontend: meleganza/MelegaSwapV2](https://github.com/meleganza/MelegaSwapV2)
 - [Live development feed](https://feed.melega.ai/)
 
