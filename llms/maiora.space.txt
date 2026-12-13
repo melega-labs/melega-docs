@@ -1,0 +1,14 @@
+# MAIORA
+
+> Human Impact marketspace: buy products, book Gigs and propose on opportunities, paying in local currency, Mcredis or both.
+
+Site: https://maiora.space
+
+## Docs
+
+- [MAIORA overview](https://github.com/melega-labs/melega-docs/blob/main/docs/products/maiora.md)
+
+## Optional
+
+- [Melega ecosystem](https://melega.ai/): overview of all Melega products
+- [Melega Labs on GitHub](https://github.com/melega-labs): docs, contract addresses, SDK

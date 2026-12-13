@@ -1,0 +1,14 @@
+# Melega Space
+
+> Discover projects, connect with people and find opportunities in Web3, with Discover, Feed and Gigs.
+
+Site: https://www.melega.space
+
+## Docs
+
+- [Melega Space overview](https://github.com/melega-labs/melega-docs/blob/main/docs/products/melega-space.md)
+
+## Optional
+
+- [Melega ecosystem](https://melega.ai/): overview of all Melega products
+- [Melega Labs on GitHub](https://github.com/melega-labs): docs, contract addresses, SDK

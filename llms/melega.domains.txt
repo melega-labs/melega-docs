@@ -1,0 +1,14 @@
+# Melega Domains
+
+> Search, register and manage domains with transparent registration, renewal and transfer pricing.
+
+Site: https://melega.domains
+
+## Docs
+
+- [Melega Domains overview](https://github.com/melega-labs/melega-docs/blob/main/docs/products/melega-domains.md)
+
+## Optional
+
+- [Melega ecosystem](https://melega.ai/): overview of all Melega products
+- [Melega Labs on GitHub](https://github.com/melega-labs): docs, contract addresses, SDK

@@ -1,0 +1,21 @@
+# Melega DEX
+
+> AI-native multichain decentralized exchange: swap, bridge, liquidity, farms and pools. MelegaSwap V2 deployments run on BNB Chain, Base, Polygon, Ethereum, Arbitrum and Avalanche; MARCO is the ecosystem token.
+
+Site: https://www.melega.finance
+
+## Docs
+
+- [Melega DEX overview](https://github.com/melega-labs/melega-docs/blob/main/docs/products/melega-dex.md)
+- [Contract addresses](https://github.com/melega-labs/melega-contracts): router and factory per chain, MARCO token, verification status
+- [SDK](https://github.com/melega-labs/melega-sdk): chain configs, addresses and minimal ABIs
+- [DefiLlama listing](https://defillama.com/protocol/melegaswap)
+
+## Source
+
+- [meleganza/MelegaSwapV2](https://github.com/meleganza/MelegaSwapV2): open-source frontend workspace
+
+## Optional
+
+- [Melega ecosystem](https://melega.ai/): overview of all Melega products
+- [Melega Labs on GitHub](https://github.com/melega-labs): docs, contract addresses, SDK

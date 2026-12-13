@@ -37,3 +37,7 @@
 * [Contract addresses](docs/contracts.md)
 * [SDK](docs/sdk.md)
 * [Security](docs/security.md)
+
+## Machine-readable
+
+* [llms.txt drafts](llms/README.md)

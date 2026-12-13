@@ -1,0 +1,14 @@
+# MARCO Chat
+
+> Private messaging without a phone number, part of the Melega ecosystem.
+
+Site: https://melega.app
+
+## Docs
+
+- [MARCO Chat overview](https://github.com/melega-labs/melega-docs/blob/main/docs/products/marco-chat.md)
+
+## Optional
+
+- [Melega ecosystem](https://melega.ai/): overview of all Melega products
+- [Melega Labs on GitHub](https://github.com/melega-labs): docs, contract addresses, SDK

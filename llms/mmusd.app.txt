@@ -1,0 +1,15 @@
+# MMUSD
+
+> Decentralized, overcollateralized stablecoin protocol on BNB Chain. 1 MMUSD = 1 USD is a reference target, not a guaranteed peg.
+
+Site: https://mmusd.app
+
+## Docs
+
+- [MMUSD overview](https://github.com/melega-labs/melega-docs/blob/main/docs/products/mmusd.md)
+- [Contract addresses](https://github.com/melega-labs/melega-contracts): MMUSD is not listed until a verified mainnet deployment exists
+
+## Optional
+
+- [Melega ecosystem](https://melega.ai/): overview of all Melega products
+- [Melega Labs on GitHub](https://github.com/melega-labs): docs, contract addresses, SDK

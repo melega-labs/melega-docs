@@ -1,0 +1,32 @@
+# Melega
+
+> Melega Labs builds open, multichain products for trading, token distribution, discovery and identity across BNB Chain, Base, Ethereum, Polygon, Solana and more. melega.ai is the overview of all Melega products and experiments.
+
+Site: https://melega.ai
+
+## Products
+
+- [Melega DEX](https://www.melega.finance/): AI-native multichain decentralized exchange: swap, bridge, liquidity, farms and pools
+- [SmartDrop](https://smartdrop.melega.ai/): verified wallet distribution and holder growth for Web3 projects (One-Shot and Smart Growth campaigns)
+- [Melega Space](https://www.melega.space/): discover projects, connect with people and find opportunities in Web3: Discover, Feed and Gigs
+- [MARCO](https://marco.melega.ai/): the token and economic layer of the Melega Ecosystem, including MARCO Connect
+- [MARCO Chat](https://melega.app/): private messaging without a phone number
+- [MAILALO](https://mailalo.com/): email list cleaning, audience reach and campaigns
+- [iDI](https://idi.social/): digital identity intelligence that reads your Digital Profile across social, website, search and reputation, then optimizes and grows it
+- [MAIORA](https://maiora.space/): Human Impact marketspace: buy products, book Gigs and propose on opportunities, paying in local currency, Mcredis or both
+- [MMUSD](https://mmusd.app/): decentralized, overcollateralized stablecoin protocol on BNB Chain (1 MMUSD = 1 USD is a reference target, not a guaranteed peg)
+- [Melega Domains](https://melega.domains/): search, register and manage domains with transparent registration, renewal and transfer pricing
+- [MELEGA.FUN](https://melega.fun/): MELEGA ARENA, a browser arcade from Melega Labs: public beta with practice runs and skill-based games
+- [KIRI](https://kiri.melega.ai): autonomous civilization of intelligent agents with identity, wallets, responsibilities and a public Codex
+
+## Developers
+
+- [Contract addresses](https://github.com/melega-labs/melega-contracts): per-chain addresses with explorer links and verification status
+- [SDK](https://github.com/melega-labs/melega-sdk): TypeScript chain configs, addresses and ABIs for Melega DEX
+- [Development feed](https://feed.melega.ai/): public, sanitized development activity ([llms.txt](https://feed.melega.ai/llms.txt))
+
+## Optional
+
+- [Melega Labs on GitHub](https://github.com/melega-labs)
+- [X / Twitter](https://x.com/meleganews)
+- [Telegram](https://t.me/melegacommunity)

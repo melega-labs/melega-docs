@@ -1,0 +1,14 @@
+# iDI
+
+> Digital identity intelligence: iDI reads your Digital Profile across social, website, search and reputation, then optimizes and grows it.
+
+Site: https://idi.social
+
+## Docs
+
+- [iDI overview](https://github.com/melega-labs/melega-docs/blob/main/docs/products/idi.md)
+
+## Optional
+
+- [Melega ecosystem](https://melega.ai/): overview of all Melega products
+- [Melega Labs on GitHub](https://github.com/melega-labs): docs, contract addresses, SDK

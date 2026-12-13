@@ -1,0 +1,14 @@
+# MELEGA.FUN
+
+> MELEGA ARENA, a browser arcade from Melega Labs: public beta with practice runs and skill-based games.
+
+Site: https://melega.fun
+
+## Docs
+
+- [MELEGA.FUN overview](https://github.com/melega-labs/melega-docs/blob/main/docs/products/melega-fun.md)
+
+## Optional
+
+- [Melega ecosystem](https://melega.ai/): overview of all Melega products
+- [Melega Labs on GitHub](https://github.com/melega-labs): docs, contract addresses, SDK
