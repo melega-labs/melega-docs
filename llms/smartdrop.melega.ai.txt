@@ -1,6 +1,6 @@
 # SmartDrop
 
-> Verified wallet distribution and holder growth for Web3 projects, with One-Shot and Smart Growth campaign modes. Multichain: BNB Chain, Solana, Base, Polygon, Robinhood Chain and ARC.
+> Verified wallet distribution and holder growth for Web3 projects, with One-Shot and Smart Growth campaign modes.
 
 Site: https://smartdrop.melega.ai
 
