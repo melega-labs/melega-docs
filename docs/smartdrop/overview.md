@@ -30,7 +30,7 @@ SmartDrop combines three things in one workflow:
 
 - **Token projects and founders** who want new holders on a specific network.
 - **Communities** that want to reward or activate an audience with a transparent, receipt-backed delivery.
-- **Partners** who introduce projects and earn MARCO referral rewards.
+- **Partners** who introduce projects and earn rewards through the [Melega referral program](referral-program.md).
 
 ## What makes it different
 
@@ -46,8 +46,10 @@ SmartDrop combines three things in one workflow:
 ## Key facts
 
 - **Pricing:** setup is free. The campaign cost is **1.00% of tokens actually distributed**, or **0.80% when the token is MARCO**. Creating a campaign, deposits, qualification, Campaign Impact and reports are free. See [Reference](reference.md#pricing).
-- **MARCO is not required** to create or launch a campaign. MARCO is used for referral rewards.
-- **Networks:** each campaign runs on the single network chosen at setup. See [supported networks](reference.md#supported-networks).
+- **MARCO is not required** to create or launch a campaign.
+- **Networks:** each campaign runs on the single network chosen at setup. **BNB Smart Chain is live; Base, Polygon, Solana, Robinhood Chain and Arc are in beta.** See [supported networks](reference.md#supported-networks).
+- **Delivery:** tokens are sent directly to recipients' wallets. There is no claim step.
+- **Wallets:** MetaMask for EVM networks; Phantom and Solflare for Solana.
 - **Non-custodial confirmation:** SmartDrop acts only after you connect the owner wallet and explicitly confirm.
 
 {% hint style="success" %}

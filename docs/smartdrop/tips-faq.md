@@ -12,13 +12,14 @@ description: Practical tips and answers to the most common SmartDrop questions.
 - **Review each lane before launch:** tokens, network gas and campaign cost are separate.
 - **Use One-Shot for a fixed list and amount, and Smart Growth for ongoing growth** with a budget and cadence.
 - **Keep a small native gas buffer** for the first Smart Growth transaction; Automatic Fuel only takes over when conditions allow.
+- **On a beta network, start small.** Only BNB Smart Chain is publicly live; the other networks are in beta.
 
 ## FAQ
 
 <details>
 <summary>Do I need MARCO to launch a campaign?</summary>
 
-No. Use the supported payment asset shown during campaign setup. MARCO is used for referral rewards, not campaign payments.
+No. Use the supported payment asset shown during campaign setup. MARCO is not required to create or launch a campaign.
 </details>
 
 <details>
@@ -70,9 +71,27 @@ SmartDrop validates the campaign settings and custody, prepares eligible recipie
 </details>
 
 <details>
-<summary>How do referral rewards work?</summary>
+<summary>How does the referral program work?</summary>
 
-Partners earn MARCO when projects they invite grow campaigns. Rewards settle in MARCO across three levels. A referral code entered at launch does not change your campaign cost.
+It is the single Melega ecosystem referral program, with one level. Get your code on [MARCO Passport](https://marco.melega.ai/), share your SmartDrop link, and the buyer gets a discount while you earn a reward. See [Melega referral program](referral-program.md).
+</details>
+
+<details>
+<summary>Do recipients have to claim their tokens?</summary>
+
+No. Tokens are sent directly to the recipients' wallets. There is no claim step.
+</details>
+
+<details>
+<summary>Which wallets can I use?</summary>
+
+MetaMask for EVM networks, and Phantom or Solflare (and other Wallet Standard wallets) for Solana. See [Supported wallets](user-guide.md#supported-wallets).
+</details>
+
+<details>
+<summary>Which networks are live?</summary>
+
+BNB Smart Chain is publicly live. Base, Polygon, Solana, Robinhood Chain and Arc are in beta.
 </details>
 
 <details>

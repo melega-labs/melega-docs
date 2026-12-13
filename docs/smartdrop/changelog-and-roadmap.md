@@ -12,8 +12,9 @@ SmartDrop is live at [smartdrop.melega.ai](https://smartdrop.melega.ai/) with:
 - **Control Room** with Running, Needs attention and Finished views
 - **Campaign Impact** with Campaign Report, CSV and JSON exports
 - **Wallet quality** presets and **Automatic Fuel** for Smart Growth
+- **BNB Smart Chain** live; **Base, Polygon, Solana, Robinhood Chain and Arc** in beta
 - **Verify a SmartDrop wallet** public page
-- **MARCO referral rewards** across three levels
+- **Melega referral program** (single level)
 - An in-app **product guide** at [/dashboard/docs](https://smartdrop.melega.ai/dashboard/docs)
 
 ## Changelog

@@ -6,20 +6,29 @@ description: Supported networks, pricing, contract references and links for Smar
 
 ## Supported networks
 
-Each campaign executes on **one** network selected at setup. The networks available for campaigns are shown in the product at creation time.
+Each campaign executes on **one** network selected at setup.
 
-| Network | Native gas asset |
-|---|---|
-| BNB Smart Chain | BNB |
-| Base | ETH |
-| Polygon | POL |
-| Solana | SOL |
-| Robinhood Chain | ETH |
-| Arc | USDC |
+| Network | Availability | Native gas asset |
+|---|---|---|
+| BNB Smart Chain | 🟢 **Live** (public) | BNB |
+| Base | 🧪 **Beta** | ETH |
+| Polygon | 🧪 **Beta** | POL |
+| Solana | 🧪 **Beta** | SOL |
+| Robinhood Chain | 🧪 **Beta** | ETH |
+| Arc | 🧪 **Beta** | USDC |
 
 {% hint style="warning" %}
-**Ask the team:** Confirm which of these networks are open to all users today, and which are in beta.
+🧪 **Beta networks:** Base, Polygon, Solana, Robinhood Chain and Arc are still in beta. Features and availability can change, and issues are more likely than on BNB Smart Chain. Start with a small test campaign.
 {% endhint %}
+
+## Wallets
+
+| Network family | Wallets |
+|---|---|
+| EVM (BNB Smart Chain, Base, Polygon, Robinhood Chain, Arc) | MetaMask |
+| Solana | Phantom, Solflare, and other Wallet Standard Solana wallets |
+
+See [Supported wallets](user-guide.md#supported-wallets) for details.
 
 ## Pricing
 
@@ -37,7 +46,8 @@ Leftover deposits and unused tokens are never treated as fee revenue. Quotes can
 ## Contracts and wallets
 
 - **Official distribution wallets:** check any address at [smartdrop.melega.ai/verify](https://smartdrop.melega.ai/verify) before you fund or interact with it.
-- **MARCO token** (used for referral rewards): see [Contract addresses](../contracts.md) and [melega-labs/melega-contracts](https://github.com/melega-labs/melega-contracts).
+- **MARCO token:** see [MARCO](../products/marco.md) and [melega-labs/melega-contracts](https://github.com/melega-labs/melega-contracts).
+- **Referral program:** [Melega referral program](referral-program.md).
 
 {% hint style="warning" %}
 **Ask the team:** Should SmartDrop's own on-chain contracts (for example a campaign registry or escrow, if deployed) be listed in melega-contracts?
@@ -54,6 +64,7 @@ Leftover deposits and unused tokens are never treated as fee revenue. Quotes can
 | **Automatic Fuel** | Conversion of a controlled amount of campaign tokens into native gas, when conditions allow |
 | **Wallet Intelligence** | The import, validation and classification of wallet evidence that prepares chain-scoped audiences |
 | **Wallets Reached (24h)** | Confirmed deliveries in the last 24 hours, shown on the homepage |
+| **Direct delivery** | Tokens go straight to recipient wallets, with no claim step |
 
 ## Links
 
@@ -62,5 +73,6 @@ Leftover deposits and unused tokens are never treated as fee revenue. Quotes can
 | App | [smartdrop.melega.ai](https://smartdrop.melega.ai/) |
 | In-app product guide | [smartdrop.melega.ai/dashboard/docs](https://smartdrop.melega.ai/dashboard/docs) |
 | Verify a wallet | [smartdrop.melega.ai/verify](https://smartdrop.melega.ai/verify) |
+| Melega referral program | [referral-program](referral-program.md) |
 | Melega ecosystem | [melega.ai](https://melega.ai/) |
 | Security policy | [Security](../security.md) |

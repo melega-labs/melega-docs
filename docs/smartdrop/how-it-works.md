@@ -88,4 +88,4 @@ Campaign Impact answers one question per campaign: *did this campaign generate v
 
 ## Referrals
 
-Partners earn **MARCO** when projects they invite grow campaigns. Rewards settle in MARCO across three levels. An optional referral code can be pasted at launch and **does not change** your campaign cost.
+SmartDrop is part of the single, ecosystem-wide **Melega referral program**: one level, a discount for the buyer and a reward for the referrer. See [Melega referral program](referral-program.md).

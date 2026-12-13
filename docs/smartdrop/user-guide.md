@@ -10,6 +10,10 @@ SmartDrop acts only after you connect and explicitly confirm. **Check the accoun
 
 ## 1. Connect your wallet
 
+{% hint style="warning" %}
+🧪 **Beta networks.** Only **BNB Smart Chain** is publicly live. Base, Polygon, Solana, Robinhood Chain and Arc are in **beta**, so start with a small test campaign there.
+{% endhint %}
+
 {% stepper %}
 {% step %}
 ### Open the app
@@ -17,8 +21,8 @@ Go to [smartdrop.melega.ai](https://smartdrop.melega.ai/) and open the dashboard
 {% endstep %}
 
 {% step %}
-### Connect
-Connect with **MetaMask**, as recommended by the in-app guide. Approve the connection request in your wallet.
+### Choose your wallet type
+Click **Connect Wallet** and choose **EVM wallet** or **Solana wallet** (Phantom or Solflare). Approve the connection request in your wallet.
 {% endstep %}
 
 {% step %}
@@ -31,8 +35,15 @@ Make sure the connected account is the **owner wallet** you want to manage the c
 📸 **Screenshot:** Wallet connection prompt and the connected account and network indicator in the dashboard
 {% endhint %}
 
-{% hint style="warning" %}
-**Ask the team:** Which wallets are supported for Solana campaigns, and is any wallet other than MetaMask supported for EVM networks?
+### Supported wallets
+
+| Network family | Wallets | Notes |
+|---|---|---|
+| **EVM** (BNB Smart Chain, Base, Polygon, Robinhood Chain, Arc) | **MetaMask** | SmartDrop uses the injected browser wallet and prefers MetaMask. |
+| **Solana** | **Phantom** and **Solflare**, plus other Solana wallets that support the Wallet Standard | Phantom, Solflare or another compatible wallet. |
+
+{% hint style="info" %}
+**Phantom is a Solana wallet in SmartDrop.** Use it for Solana campaigns. It is not used as the signer on EVM networks, where you connect MetaMask.
 {% endhint %}
 
 ## 2. Create a One-Shot campaign
@@ -47,7 +58,7 @@ In **Find New Holders**, select **One-Shot**.
 
 {% step %}
 ### Enter the token and network
-Select the campaign network and enter the token you want to distribute. The campaign executes **only** on the network you select here.
+Select the campaign network and enter the token you want to distribute. The campaign executes **only** on the network you select here. **BNB Smart Chain is live; Base, Polygon, Solana, Robinhood Chain and Arc are in beta.** See [supported networks](reference.md#supported-networks).
 {% endstep %}
 
 {% step %}
@@ -136,7 +147,7 @@ Blockchain transactions are irreversible once confirmed. Double-check the addres
 📸 **Screenshot:** Verify a SmartDrop wallet page with a verified result
 {% endhint %}
 
-## 5. Track results and claims
+## 5. Track results and deliveries
 
 {% tabs %}
 {% tab title="Control Room" %}
@@ -160,6 +171,6 @@ Running campaigns can be managed from the campaign view. Use **Needs attention**
 📸 **Screenshot:** Campaign Impact view with the KPI cards and the export buttons
 {% endhint %}
 
-{% hint style="warning" %}
-**Ask the team:** Do recipients need to claim, or are tokens always delivered directly to their wallets? If there is a recipient claim flow, where does a recipient check it?
+{% hint style="success" %}
+**No claim step.** Tokens are sent **directly to the recipients' wallets**. Recipients don't need to claim anything. You can follow delivery receipts in the Control Room.
 {% endhint %}
