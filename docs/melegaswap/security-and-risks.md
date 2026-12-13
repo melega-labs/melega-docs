@@ -32,7 +32,8 @@ The router and factory are Uniswap V2-style contracts. Their source verification
 | **Token risk** | Anyone can create a token and a pair. Tokens can have transfer taxes, blacklists, mint functions or no real liquidity. Listing is not an endorsement. |
 | **Reward risk** | Farm and pool rewards can end, change or be worth less over time. Cards marked "Partial" or "—" have no verified APR or TVL. |
 | **Bridge risk** | Cross-chain transfers depend on LayerZero messaging and on the contracts at both ends. Transfers can be delayed, and a wrong destination is not reversible. |
-| **Beta features** | Features labelled **BETA**, such as the AI Liquidity Builder, may change and carry additional risk. |
+| **Beta features** | Features labelled **BETA**, such as the [AI Liquidity Builder](ai-liquidity-builder.md), may change and carry additional risk. The Liquidity Builder contracts have no published source verification or audit. |
+| **Wrong MARCO contract** | Older MARCO deployments were test deployments and are legacy. Use only the [canonical MARCO contracts](reference.md#marco-token-contracts). |
 | **Phishing** | Fake sites, fake tokens and fake support accounts target DEX users. |
 
 ## Wallet safety checklist

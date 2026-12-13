@@ -36,7 +36,19 @@ Melega DEX shows values only when they can be verified from indexed data. Missin
 <details>
 <summary>What do I earn as a liquidity provider?</summary>
 
-A share of the trading fees of the pool, plus MARCO rewards if you stake your LP tokens in an eligible farm.
+A share of the swap fee, plus MARCO rewards if you stake your LP tokens in an eligible farm. The swap fee is **0.25% of the input amount per swap**; see [Fees](reference.md#fees).
+</details>
+
+<details>
+<summary>Which MARCO contract is the real one?</summary>
+
+The contracts listed on marco.melega.ai, CoinMarketCap and CoinGecko. Earlier deployments were test deployments and are legacy. See the [canonical MARCO contracts](reference.md#marco-token-contracts).
+</details>
+
+<details>
+<summary>Is the AI Liquidity Builder safe to use?</summary>
+
+It is a beta feature with additional risk, and no audit covers it. Read [AI Liquidity Builder](ai-liquidity-builder.md) first.
 </details>
 
 <details>

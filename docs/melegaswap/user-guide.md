@@ -154,6 +154,11 @@ Connect the **source wallet**, enter the **destination wallet** and the MARCO am
 ### Submit and track
 Confirm in your wallet, then follow the five delivery stages until **MARCO delivered**. Keep the transfer GUID from **Advanced details** for support.
 {% endstep %}
+
+{% step %}
+### Verify the token address
+The **Advanced details** panel lists the canonical MARCO address for each network. Compare it with the [canonical MARCO contracts](reference.md#marco-token-contracts) before you add MARCO to your wallet. Older test deployments are legacy and must not be used.
+{% endstep %}
 {% endstepper %}
 
 {% hint style="info" %}

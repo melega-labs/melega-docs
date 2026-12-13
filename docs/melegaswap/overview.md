@@ -23,7 +23,7 @@ On-chain traders and token projects often need several tools: one to swap, anoth
 Melega DEX puts the core DeFi flows in one place:
 
 - **Swap** through the best available route, with slippage, minimum received, price impact and estimated gas shown before you confirm.
-- **Liquidity:** add and remove liquidity, manage positions across networks, and try the **AI Liquidity Builder** (beta).
+- **Liquidity:** add and remove liquidity, manage positions across networks, and try the **[AI Liquidity Builder](ai-liquidity-builder.md)** (beta).
 - **Farms:** stake LP tokens to earn MARCO rewards.
 - **Pools:** stake MARCO to earn partner-token rewards.
 - **MARCO Bridge:** move MARCO across supported networks with tracked delivery.
@@ -48,7 +48,8 @@ Melega DEX puts the core DeFi flows in one place:
 ## Key facts
 
 - **Contracts:** Uniswap V2-style router and factory contracts (`DEXRouter` / `DEXFactory`), deployed on BNB Smart Chain, Base, Polygon, Ethereum, Arbitrum One and Avalanche C-Chain. See [Reference](reference.md).
-- **Ecosystem token:** MARCO (MELEGA). Farms reward MARCO, and pools let you stake MARCO.
+- **Swap fee:** 0.25% of the input amount per swap, accruing to liquidity providers. See [Fees](reference.md#fees).
+- **Ecosystem token:** MARCO (MELEGA). Farms reward MARCO, and pools let you stake MARCO. See the [canonical MARCO contracts](reference.md#marco-token-contracts).
 - **Audits:** no dedicated public audit of the MelegaSwap router and factory has been published. See [Security & risks](security-and-risks.md).
 
 {% hint style="success" %}

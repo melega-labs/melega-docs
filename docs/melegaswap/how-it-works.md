@@ -34,23 +34,17 @@ flowchart LR
 
 You choose an input and an output token. The swap screen shows the **available routes** (for example *MelegaSwap V2*), the expected output, minimum received, price impact and estimated gas. You confirm in your wallet; the router executes against the pool.
 
+Every swap pays a **0.25% fee on the input amount**, which accrues to liquidity providers (see [Fees](reference.md#fees) for the sources and the one chain where a small protocol share is switched on).
+
 {% hint style="info" %}
 The swap screen also shows a **protocol fee** preview, calculated as 25% of the estimated gas and marked "preview only · Not collected".
-{% endhint %}
-
-{% hint style="warning" %}
-**Ask the team:** What is the liquidity-provider trading fee per swap on MelegaSwap V2 pairs, and is there any protocol fee that is actually collected?
 {% endhint %}
 
 ## Liquidity
 
 Liquidity providers deposit two tokens in the pool ratio and receive LP tokens. They earn a share of the trading fees for as long as they stay in the pool. Removing liquidity returns both tokens. You can choose to receive the native asset in wrapped form (**Receive as Wrapped Native**).
 
-**AI Liquidity Builder (beta)** runs a liquidity program in five steps: select a pair, deposit a reserve, choose a strategy (*Conservative*, *Balanced*, *AI Optimized* or *Aggressive*), choose a frequency, and start.
-
-{% hint style="warning" %}
-**Ask the team:** How does the AI Liquidity Builder decide its actions, who holds the deposited reserve, and can it be stopped and withdrawn at any time?
-{% endhint %}
+**AI Liquidity Builder (beta)** is a separate, automated liquidity program for project tokens. It is in beta and carries extra risk: read [AI Liquidity Builder](ai-liquidity-builder.md) before using it.
 
 ## Farms
 
