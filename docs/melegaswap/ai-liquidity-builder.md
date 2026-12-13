@@ -1,5 +1,5 @@
 ---
-description: AI Liquidity Builder (beta) on Melega DEX: what it does, how it decides, who holds the funds, and what is not yet confirmed.
+description: "AI Liquidity Builder (beta) on Melega DEX - what it does, how it decides, who holds the funds, and what is not yet confirmed."
 ---
 
 # AI Liquidity Builder (beta)
