@@ -10,8 +10,8 @@ Melega Labs builds open, multichain products for trading, token distribution, di
 
 | Product | What it does | Link |
 |---|---|---|
-| **Melega DEX** | AI-native multichain decentralized exchange: swap, bridge, liquidity, farms and pools | [melega.finance](https://www.melega.finance/) |
-| **SmartDrop** | Verified wallet distribution and holder growth for Web3 projects (One-Shot and Smart Growth campaigns) | [smartdrop.melega.ai](https://smartdrop.melega.ai/) |
+| **Melega DEX** | AI-native multichain decentralized exchange: swap, bridge, liquidity, farms and pools | [melega.finance](https://www.melega.finance/) · [Docs](docs/melegaswap/overview.md) |
+| **SmartDrop** | Verified wallet distribution and holder growth for Web3 projects (One-Shot and Smart Growth campaigns) | [smartdrop.melega.ai](https://smartdrop.melega.ai/) · [Docs](docs/smartdrop/overview.md) |
 | **Melega Space** | Discover projects, connect with people and find opportunities in Web3: Discover, Feed and Gigs | [melega.space](https://www.melega.space/) |
 | **MARCO** | The token and economic layer of the Melega Ecosystem, including MARCO Connect | [marco.melega.ai](https://marco.melega.ai/) |
 | **MARCO Chat** | Private messaging without a phone number | [melega.app](https://melega.app/) |

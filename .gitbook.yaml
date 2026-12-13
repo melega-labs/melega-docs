@@ -3,3 +3,7 @@ root: ./
 structure:
   readme: README.md
   summary: SUMMARY.md
+
+redirects:
+  trading-and-finance/melega-dex: docs/melegaswap/overview.md
+  growth-and-distribution/smartdrop: docs/smartdrop/overview.md
