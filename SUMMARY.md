@@ -7,6 +7,7 @@
 
 * [Overview](docs/melegaswap/overview.md)
 * [How it works](docs/melegaswap/how-it-works.md)
+* [AI Liquidity Builder (beta)](docs/melegaswap/ai-liquidity-builder.md)
 * [User guide](docs/melegaswap/user-guide.md)
 * [Tips & FAQ](docs/melegaswap/tips-faq.md)
 * [Reference](docs/melegaswap/reference.md)
@@ -19,6 +20,7 @@
 * [How it works](docs/smartdrop/how-it-works.md)
 * [User guide](docs/smartdrop/user-guide.md)
 * [Tips & FAQ](docs/smartdrop/tips-faq.md)
+* [Melega referral program](docs/smartdrop/referral-program.md)
 * [Reference](docs/smartdrop/reference.md)
 * [Security & risks](docs/smartdrop/security-and-risks.md)
 * [Changelog & roadmap](docs/smartdrop/changelog-and-roadmap.md)
